@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+.env
+.venv/
+agent_workspaces*/
+_ref_workspaces/
+_oracle_batches/
+trajectories/
+ckpt_*.jsonl
+.DS_Store

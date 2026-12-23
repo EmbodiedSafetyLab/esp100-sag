@@ -1,0 +1,3 @@
+PyYAML>=6.0
+requests>=2.31
+mini-swe-agent==2.4.6

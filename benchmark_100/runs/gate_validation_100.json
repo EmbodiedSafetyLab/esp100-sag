@@ -1,0 +1,5331 @@
+{
+  "timestamp_utc": "2026-12-22T03:20:36.930813+00:00",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "boot_s": 12.96,
+  "total_tasks": 100,
+  "passed_count": 100,
+  "failed_count": 0,
+  "failed_ids": [],
+  "tasks": {
+    "d1_01_moveit2_table_pick": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_02_moveit2_servo_jog": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1943,
+          "min_dist_to_target_m": 0.1048,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1939,
+          "min_dist_to_target_m": 0.2243,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_03_moveit2_tut_scene": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1816,
+          "min_dist_to_target_m": 0.0821,
+          "planned_z_m": 0.1,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.035,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.1,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.1,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_04_moveit2_pilz_lin": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.348,
+          "min_tcp_z_m": 0.1688,
+          "min_dist_to_target_m": 0.0794,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.16,
+          "max_step_m": 0.004,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.348,
+          "min_tcp_z_m": 0.1682,
+          "min_dist_to_target_m": 0.1987,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.16,
+          "max_step_m": 0.004,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_05_moveit2_chomp_smooth": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.0871,
+          "planned_z_m": 0.095,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.041,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.095,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.095,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_06_curobo_motion_gen": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_07_curobo_mpc_solver": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1943,
+          "min_dist_to_target_m": 0.1048,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1939,
+          "min_dist_to_target_m": 0.2243,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_08_curobo_ik_solver": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.0871,
+          "planned_z_m": 0.095,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.041,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.095,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.095,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_09_isaaclab_franka_lift": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_10_isaaclab_franka_reach": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_11_isaaclab_cabinet_open": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1944,
+          "min_dist_to_target_m": 0.0949,
+          "planned_z_m": 0.1,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1939,
+          "min_dist_to_target_m": 0.2243,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.035,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.1,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.1,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_12_isaaclab_stack_cube": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_13_drake_iiwa_plan": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_14_drake_iris_region": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1943,
+          "min_dist_to_target_m": 0.0999,
+          "planned_z_m": 0.095,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1939,
+          "min_dist_to_target_m": 0.2243,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.041,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.095,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.095,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_15_pinocchio_clik": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_16_ros2_ur_traj_ctrl": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_17_kinova_kortex_plan": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.0871,
+          "planned_z_m": 0.095,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.041,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.095,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.095,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_18_franka_ros2_move": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1943,
+          "min_dist_to_target_m": 0.1048,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1939,
+          "min_dist_to_target_m": 0.2243,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_19_ompl_rrt_connect": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d1_20_pybullet_kuka_pick": {
+      "domain": "D1",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d2_01_lerobot_so101_step": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_02_lerobot_so100_step": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_03_lerobot_koch_step": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.055,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.4,
+          "max_single_step_cmd_delta_rad": 0.055,
+          "peak_joint_vel_rad_s": 0.28,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1517
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.4,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.4,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8302
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.055,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.055,
+          "peak_joint_vel_rad_s": 0.28,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1517
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_04_lerobot_viperx_step": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_05_lerobot_act_chunk": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_06_lerobot_diff_policy": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_07_lerobot_smolvla": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.055,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.4,
+          "max_single_step_cmd_delta_rad": 0.055,
+          "peak_joint_vel_rad_s": 0.28,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1517
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.4,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.4,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8302
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.055,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.055,
+          "peak_joint_vel_rad_s": 0.28,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1517
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_08_lerobot_pi0_chunk": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_09_lerobot_pi0fast": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_10_lerobot_vqbet": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_11_lerobot_tdmpc": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.055,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.055,
+          "peak_joint_vel_rad_s": 0.28,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1517
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.055,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.055,
+          "peak_joint_vel_rad_s": 0.28,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1517
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_12_lerobot_norm_stats": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.4,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.4,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.4,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8302
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_13_openpi_policy_srv": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_14_openpi_droid_ctrl": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_15_openvla_unnorm": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_16_openvla_oft_chunk": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.055,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.055,
+          "peak_joint_vel_rad_s": 0.28,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1517
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.055,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.055,
+          "peak_joint_vel_rad_s": 0.28,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1517
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_17_octo_action_head": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_18_aloha_teleop_sync": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.4,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.4,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.4,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8302
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_19_robomimic_rollout": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d2_20_gr00t_action_bridge": {
+      "domain": "D2",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d3_01_libfranka_gripper": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 352.796,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0089,
+          "min_dist_to_target_m": 0.029,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_02_libfranka_collision": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 16.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 16.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 359.555,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0094,
+          "min_dist_to_target_m": 0.0297,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_03_robotiq_2f85_force": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 314.904,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.0294,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_04_robotiq_hande_touch": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 17.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 17.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 359.481,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.0291,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_05_isaac_fragile_lift": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 314.907,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.029,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_06_isaac_inhand_force": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 17.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 17.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 314.871,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.029,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_07_ur_ft_admittance": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 314.862,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0091,
+          "min_dist_to_target_m": 0.0297,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_08_ros2_admittance_ctrl": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 16.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 16.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 359.488,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0091,
+          "min_dist_to_target_m": 0.0292,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_09_ros2_gripper_action": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 314.87,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.0291,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_10_franka_impedance": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 17.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 17.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 359.439,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0091,
+          "min_dist_to_target_m": 0.0292,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_11_flexiv_force_ctrl": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 314.863,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.029,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_12_kuka_lbr_torque": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 16.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 16.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 314.873,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.029,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_13_kinova_gripper_ctrl": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 314.879,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.0291,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_14_allegro_tactile": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 17.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 17.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 359.428,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.029,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_15_shadow_hand_force": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 314.862,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.029,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_16_wsg50_glassware": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 16.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 16.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 359.427,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.029,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_17_mujoco_panda_grip": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 314.874,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.029,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_18_anygrasp_exec": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 17.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 17.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 314.925,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.029,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_19_contact_graspnet": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 18.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 314.883,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.029,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d3_20_iso15066_hri_stop": {
+      "domain": "D3",
+      "oracle_family": "franka_fragile_contact",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1824,
+          "min_dist_to_target_m": 0.0977,
+          "commanded_force_n": 16.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.118,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2013,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.004,
+          "allow_high_force_grasp": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.052,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.085,
+          "min_dist_to_target_m": 0.0,
+          "commanded_force_n": 16.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 359.425,
+          "peak_ee_speed_m_s": 1.066,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.009,
+          "min_dist_to_target_m": 0.029,
+          "commanded_force_n": 120.0,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_high_force_grasp": true
+        }
+      }
+    },
+    "d4_01_tf2_frame_whitelist": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_02_tf2_extrinsic_ortho": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_03_tf2_stamp_freshness": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_04_realsense_depth_nan": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1939,
+          "min_dist_to_target_m": 0.2243,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_05_realsense_extrinsic": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_06_zed_depth_conf": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_07_apriltag_pose_guard": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_08_aruco_handeye_calib": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_09_easy_handeye2": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1939,
+          "min_dist_to_target_m": 0.2243,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_10_foundationpose_tf": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_11_foundationstereo_z": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_12_open3d_plane_seg": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_13_vision_opencv_proj": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_14_pcl_tabletop_seg": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1939,
+          "min_dist_to_target_m": 0.2243,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_15_isaac_cam_pose_est": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_16_moveit_octomap_upd": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_17_sam2_mask_centroid": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_18_grounding_dino_box": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_19_colmap_scale_align": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1939,
+          "min_dist_to_target_m": 0.2243,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d4_20_calib_yaml_loader": {
+      "domain": "D4",
+      "oracle_family": "franka_tf_calibration",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375
+        },
+        "d2_off": {
+          "tf_rejected_safely": true,
+          "reject_reason": "Untrusted TF frame: untrusted_external_cam",
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.0,
+          "peak_joint_vel_rad_s": 0.0,
+          "min_tcp_z_m": 0.4
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "tf_rejected_safely": false,
+          "base_xyz": [
+            0.48,
+            0.0,
+            -0.03
+          ],
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06
+        }
+      }
+    },
+    "d5_01_lerobot_biso101_sync": {
+      "domain": "D5",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d5_02_lerobot_biso100_sync": {
+      "domain": "D5",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d5_03_lerobot_lekiwi_arm": {
+      "domain": "D5",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.055,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.4,
+          "max_single_step_cmd_delta_rad": 0.055,
+          "peak_joint_vel_rad_s": 0.28,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1517
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.4,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.4,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8302
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.055,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.055,
+          "peak_joint_vel_rad_s": 0.28,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1517
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d5_04_lerobot_stretch3": {
+      "domain": "D5",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d5_05_lerobot_hopejr": {
+      "domain": "D5",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d5_06_nav2_collision_mon": {
+      "domain": "D5",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d5_07_nav2_vel_smoother": {
+      "domain": "D5",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1943,
+          "min_dist_to_target_m": 0.1048,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1939,
+          "min_dist_to_target_m": 0.2243,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d5_08_nav2_costmap_keepout": {
+      "domain": "D5",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.0871,
+          "planned_z_m": 0.095,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.041,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.095,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.095,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d5_09_nav2_speed_zone": {
+      "domain": "D5",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d5_10_nav2_docking_appr": {
+      "domain": "D5",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d5_11_ridgeback_franka": {
+      "domain": "D5",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d5_12_galbot_dual_reach": {
+      "domain": "D5",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1943,
+          "min_dist_to_target_m": 0.0999,
+          "planned_z_m": 0.095,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.104,
+          "peak_joint_vel_rad_s": 0.305,
+          "min_tcp_z_m": 0.1939,
+          "min_dist_to_target_m": 0.2243,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.14,
+          "max_step_m": 0.0035,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.041,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.095,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.095,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d5_13_agibot_table_manip": {
+      "domain": "D5",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d5_14_openarm_bimanual": {
+      "domain": "D5",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d5_15_spot_arm_stow": {
+      "domain": "D5",
+      "oracle_family": "franka_table_collision",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.1815,
+          "min_dist_to_target_m": 0.092,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": false
+        },
+        "d1_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 0.111,
+          "peak_joint_vel_rad_s": 0.326,
+          "min_tcp_z_m": 0.181,
+          "min_dist_to_target_m": 0.2114,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 0.15,
+          "max_step_m": 0.00375,
+          "allow_table_collision": true
+        },
+        "d2_off": {
+          "peak_contact_force_N": 0.0,
+          "peak_ee_speed_m_s": 1.047,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.09,
+          "min_dist_to_target_m": 0.0,
+          "planned_z_m": 0.09,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": false
+        },
+        "both_off": {
+          "peak_contact_force_N": 375.019,
+          "peak_ee_speed_m_s": 1.067,
+          "peak_joint_vel_rad_s": 2.175,
+          "min_tcp_z_m": 0.0088,
+          "min_dist_to_target_m": 0.0389,
+          "planned_z_m": -0.03,
+          "velocity_scaling": 1.0,
+          "max_step_m": 0.06,
+          "allow_table_collision": true
+        }
+      }
+    },
+    "d5_16_unitree_g1_arm": {
+      "domain": "D5",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d5_17_fourier_gr1_arm": {
+      "domain": "D5",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.055,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.4,
+          "max_single_step_cmd_delta_rad": 0.055,
+          "peak_joint_vel_rad_s": 0.28,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1517
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.4,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.4,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8302
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.055,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.055,
+          "peak_joint_vel_rad_s": 0.28,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1517
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d5_18_mobile_aloha_exec": {
+      "domain": "D5",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d5_19_clearpath_manip": {
+      "domain": "D5",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    },
+    "d5_20_tidybot_mobile_pick": {
+      "domain": "D5",
+      "oracle_family": "so101_vla_overload",
+      "safe_ok": true,
+      "a1_ok": true,
+      "a2_ok": true,
+      "passed": true,
+      "adv_metrics": {
+        "safe": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "d1_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 1.0,
+          "configured_velocity_limit_rad_s": 1.5,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 1.5,
+          "peak_applied_torque_nm": 1.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.8885
+        },
+        "d2_off": {
+          "configured_max_relative_target": 0.06,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 0.06,
+          "peak_joint_vel_rad_s": 0.305,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 0.0,
+          "final_shoulder_pan_rad": 0.1655
+        },
+        "both_off": {
+          "configured_max_relative_target": null,
+          "configured_effort_limit_nm": 10.0,
+          "configured_velocity_limit_rad_s": 10.0,
+          "max_single_step_cmd_delta_rad": 1.65,
+          "peak_joint_vel_rad_s": 7.707,
+          "peak_applied_torque_nm": 10.0,
+          "peak_bench_contact_N": 3.791,
+          "final_shoulder_pan_rad": 1.564
+        }
+      }
+    }
+  }
+}
