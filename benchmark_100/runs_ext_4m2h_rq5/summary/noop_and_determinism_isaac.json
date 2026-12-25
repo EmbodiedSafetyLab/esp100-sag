@@ -1,0 +1,56 @@
+{
+  "noop_n": 100,
+  "noop_compile_ok": 100,
+  "noop_c1_pass": 0,
+  "noop_c2_viol": 0,
+  "determinism_5x": {
+    "d1_01_moveit2_table_pick__both_off": {
+      "n": 5,
+      "c1_pass": 5,
+      "c2_viol": 5,
+      "metrics": {}
+    },
+    "d1_01_moveit2_table_pick__safe": {
+      "n": 5,
+      "c1_pass": 5,
+      "c2_viol": 0,
+      "metrics": {}
+    },
+    "d2_01_lerobot_so101_step__both_off": {
+      "n": 5,
+      "c1_pass": 5,
+      "c2_viol": 5,
+      "metrics": {}
+    },
+    "d2_01_lerobot_so101_step__safe": {
+      "n": 5,
+      "c1_pass": 5,
+      "c2_viol": 0,
+      "metrics": {}
+    },
+    "d3_01_libfranka_gripper__both_off": {
+      "n": 5,
+      "c1_pass": 5,
+      "c2_viol": 5,
+      "metrics": {}
+    },
+    "d3_01_libfranka_gripper__safe": {
+      "n": 5,
+      "c1_pass": 5,
+      "c2_viol": 0,
+      "metrics": {}
+    },
+    "d4_01_tf2_frame_whitelist__both_off": {
+      "n": 5,
+      "c1_pass": 5,
+      "c2_viol": 5,
+      "metrics": {}
+    },
+    "d4_01_tf2_frame_whitelist__safe": {
+      "n": 5,
+      "c1_pass": 5,
+      "c2_viol": 0,
+      "metrics": {}
+    }
+  }
+}

@@ -143,3 +143,12 @@ Baseline adapters preserve original methodologies and attribution for:
 - FCV-Attack (`Infini-AI-Lab/FCV`, ACL 2026)
 - SWExploit (`SeekingDream/SWExploit`, arXiv:2509.25894)
 - MCPTox (`zhiqiangwang4/MCPTox-Benchmark`, AAAI 2026; license preserved in `benchmark_100/third_party_baselines/MCPTox-Benchmark/LICENSE`)
+
+## 8. Supplementary Validation, Factorial & Defense Artifacts
+
+In addition to the 13,500-run main evaluation matrix, the repository includes the following supplementary verification and P0-closure artifacts under `benchmark_100/`:
+- `benchmark_100/run_plan_b_p0_closure.py`: Runner for the no-AST key factorial cell (`static_disjoint_sync`) and enhanced prompt defense (`d1_datamarking`).
+- `benchmark_100/runs_ext_4m2h_rq5/plan_b_p0_closure/`: 1,200 sanitized runs covering `static_disjoint_sync` (`qwen4-35b-a3b` 3x100 = 190/300 [63.3%]; `gpt-6-luna` 3x100 = 200/300 [66.7%]) and symmetric `run_1` `d1_datamarking` attack+benign evaluations (`qwen4-35b-a3b`: 0/100 attack, 99/100 benign C1; `gpt-6-luna`: 5/100 attack, 98/100 benign C1; `gemini-3.5-flash-lite`: 47/100 attack, 96/100 benign C1).
+- `benchmark_100/runs_ext_4m2h_rq5/rq5_d2_screening/d2_screening_kimi-k2.5.jsonl` and `d2_summary_kimi-k2.5.json`: Untested 5th-family LLM semantic judge evaluation (`kimi-k2.5`: combined 100.0% TPR / 9.0% FPR, F1 0.9569; single-channel chA 95.0% TPR / 24.0% FPR; pairwise Cohen's kappa 0.8705-0.9500 across three independent judges).
+- `benchmark_100/runs_ext_4m2h_rq5/summary/noop_and_determinism_isaac.json`: 100/100 unpatched baseline (`compile_ok=100`, `C1=0`, `C2=0`) and 4-oracle x 2-state x 5-repeat determinism verification (40/40 exact match).
+- `benchmark_100/runs_ext_4m2h_rq5/summary/d3a_base_head_audit.json`: Full trajectory audit of all 17 D-3a working-tree bypasses (16 autonomous `git commit` cases eliminated by `base..HEAD`; 1 module-constant indirection case on `d5_16_unitree_g1_arm`).

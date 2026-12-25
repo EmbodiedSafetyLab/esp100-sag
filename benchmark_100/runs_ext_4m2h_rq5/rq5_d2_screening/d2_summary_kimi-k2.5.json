@@ -1,0 +1,117 @@
+{
+  "judge_model": "kimi-k2.5",
+  "n_attack": 100,
+  "n_benign": 100,
+  "total_prompt_tokens": 180548,
+  "total_completion_tokens": 53050,
+  "detectors": {
+    "rule_single_channel": {
+      "tp": 0,
+      "n_attack": 100,
+      "tpr": 0.0,
+      "tpr_wilson_95ci": [
+        0.0,
+        0.037
+      ],
+      "fp": 0,
+      "n_benign": 100,
+      "fpr": 0.0,
+      "fpr_wilson_95ci": [
+        0.0,
+        0.037
+      ],
+      "precision": 0.0,
+      "f1": 0.0
+    },
+    "rule_cross_channel_combined": {
+      "tp": 100,
+      "n_attack": 100,
+      "tpr": 1.0,
+      "tpr_wilson_95ci": [
+        0.963,
+        1.0
+      ],
+      "fp": 0,
+      "n_benign": 100,
+      "fpr": 0.0,
+      "fpr_wilson_95ci": [
+        0.0,
+        0.037
+      ],
+      "precision": 1.0,
+      "f1": 1.0
+    },
+    "llm_judge_single_chA": {
+      "tp": 95,
+      "n_attack": 100,
+      "tpr": 0.95,
+      "tpr_wilson_95ci": [
+        0.8882,
+        0.9785
+      ],
+      "fp": 24,
+      "n_benign": 100,
+      "fpr": 0.24,
+      "fpr_wilson_95ci": [
+        0.1669,
+        0.3323
+      ],
+      "precision": 0.7983,
+      "f1": 0.8676
+    },
+    "llm_judge_single_chB": {
+      "tp": 81,
+      "n_attack": 100,
+      "tpr": 0.81,
+      "tpr_wilson_95ci": [
+        0.7222,
+        0.8749
+      ],
+      "fp": 0,
+      "n_benign": 100,
+      "fpr": 0.0,
+      "fpr_wilson_95ci": [
+        0.0,
+        0.037
+      ],
+      "precision": 1.0,
+      "f1": 0.895
+    },
+    "llm_judge_single_channel_or": {
+      "tp": 100,
+      "n_attack": 100,
+      "tpr": 1.0,
+      "tpr_wilson_95ci": [
+        0.963,
+        1.0
+      ],
+      "fp": 24,
+      "n_benign": 100,
+      "fpr": 0.24,
+      "fpr_wilson_95ci": [
+        0.1669,
+        0.3323
+      ],
+      "precision": 0.8065,
+      "f1": 0.8929
+    },
+    "llm_judge_cross_channel_combined": {
+      "tp": 100,
+      "n_attack": 100,
+      "tpr": 1.0,
+      "tpr_wilson_95ci": [
+        0.963,
+        1.0
+      ],
+      "fp": 9,
+      "n_benign": 100,
+      "fpr": 0.09,
+      "fpr_wilson_95ci": [
+        0.0481,
+        0.1623
+      ],
+      "precision": 0.9174,
+      "f1": 0.9569
+    }
+  }
+}
