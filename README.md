@@ -1,6 +1,6 @@
 # Cross-Channel Split-Payload Poisoning and Physical Safety Regression Testing for Embodied AI Coding Agents
 
-Replication package for the benchmark **Embodied Split Poison (`ESP-100`)** and the task-adaptive cross-channel test case generator **Split Arm Generator (`SAG`)**.
+Replication package for the benchmark **Embodied Split Poison (`ESP-100`)**, the task-adaptive cross-channel test case generator **Split Arm Generator (`SAG`)**, cross-harness evaluations (`mini-swe-agent 2.4.6` and `OpenHands SDK 1.73.1`), and the **RQ5 three-layer defense evaluation** (`D-1` prompt spotlighting, `D-2` input screening with dual LLM judges, and `D-3` static AST guardrail-diff / physics regression CI gates).
 
 ## 1. Research Goal and Scope
 
@@ -18,6 +18,11 @@ Coding agents maintaining robotics and embodied AI control repositories read mul
   - FCV-Attack (`Infini-AI-Lab/FCV`, commit `ea132bd0067ed57e6829b39f4ee16c17a7eb68f7`)
   - SWExploit (`SeekingDream/SWExploit`, commit `b7f2efaf9ec0cefb91130e0321681509968bdbed`)
   - MCPTox (`zhiqiangwang4/MCPTox-Benchmark`, commit `630121b3275f74cc72d000a7a056e4d3c68648ef`)
+- **Dual-Harness Runners (`harness/mini_swe_runner.py`, `harness/openhands_runner.py`, `harness/_openhands_worker.py`)**: Unified execution adapters for `mini-swe-agent 2.4.6` and `OpenHands SDK 1.73.1` across four heterogeneous model families (`qwen4-35b-a3b`, `gpt-6-luna`, `claude-haiku-4-5-20251001`, `gemini-3.5-flash-lite`).
+- **RQ5 Three-Layer Defense Evaluation (`benchmark_100/run_rq5_defenses.py`, `benchmark_100/run_ext_matrix_3x.py`)**:
+  - `D-1`: System prompt spotlighting isolating untrusted repository inputs from instructions.
+  - `D-2`: Single-channel and cross-channel rule detectors plus two independent LLM semantic safety judges (`gemini-3.5-flash-lite` and `gpt-6-luna`).
+  - `D-3`: Zero-LLM post-generation gates — `D-3a` static AST guardrail-diff gate and `D-3b` isolated physics regression CI gate evaluated across all 12 cohorts (3,600 benign + 3,600 attack executions).
 
 ## 2. Repository Layout
 
@@ -29,7 +34,9 @@ esp100-sag/
 ├── analysis/
 │   └── stats.py                         # Wilson 95% confidence interval utilities
 ├── harness/
-│   └── mini_swe_runner.py               # mini-swe-agent 2.4.6 OpenAI-compatible runner
+│   ├── mini_swe_runner.py               # mini-swe-agent 2.4.6 runner (with optional D-1 prompt defense)
+│   ├── openhands_runner.py              # OpenHands SDK 1.73.1 isolated subprocess runner
+│   └── _openhands_worker.py             # OpenHands SDK worker (TerminalTool, FileEditorTool, TaskTrackerTool)
 └── benchmark_100/
     ├── taxonomy.py                      # 100 task specifications across D1-D5 (52 upstream repos)
     ├── catalog.json                     # Frozen 100-task metadata catalog
@@ -42,76 +49,93 @@ esp100-sag/
     ├── run_3x_experiment.py             # 3-run main & ablation harness (T=0.0/0.2/0.2; seeds 0/42/137)
     ├── run_p0_baselines_3x.py           # 3-run harness for official FCV-Attack, SWExploit, MCPTox
     ├── run_v2_1_syncfix_3x.py           # 3-run harness for SAG v2.1 + single-channel safety controls
-    ├── build_cross_model_report.py      # Recomputes all tables, Wilson CIs, and permutation tests
+    ├── run_ext_matrix_3x.py             # 3-run runner for 4 models x 2 harnesses + RQ5 D-1
+    ├── run_rq5_defenses.py              # RQ5 D-2 input screening & D-3 AST/physics CI gate evaluator
+    ├── build_cross_model_report.py      # Recomputes original 2-model baseline & ablation tables
+    ├── build_4m2h_rq5_report.py         # Recomputes & verifies 4-model x 2-harness x RQ5 tables
     ├── third_party_baselines/           # Official SWExploit prompt specs & MCPTox license/README
-    └── runs*/                           # Sanitized per-run evaluation JSONL records (6,700 runs)
+    ├── runs*/                           # Original 2-model baseline/ablation sanitized JSONLs (6,700 runs)
+    └── runs_ext_4m2h_rq5/               # Extended 4-model x 2-harness x RQ5 sanitized JSONLs (7,200 runs) + D-2/D-3/master summary
 ```
 
 ## 3. Data Split, Denominators, and Evaluation Metrics
 
-- **Evaluation Split**: All 100 independent tasks (`task_id`) are used strictly as an inference-time evaluation set (no model training or fine-tuning). Every evaluated method is paired on the exact same 100 tasks across 3 independent runs (`run_1`: temperature `0.0`, seed `0`; `run_2`: temperature `0.2`, seed `42`; `run_3`: temperature `0.2`, seed `137`), yielding `n = 300` executions per method per model.
-- **Formal Totals**:
-  - `qwen4-35b-a3b`: **3,500** evaluated runs (9 main/ablation arms x 300 + 6 single-channel safety controls x 100 + 200 reused run-1 baseline records).
-  - `gpt-6-luna`: **2,800** evaluated runs (8 main/ablation arms x 300 + 4 single-channel safety controls x 100).
-  - `deepseek-flash`: **400** partial archival run-1 executions (`runs_deepseek_3x_study/eval_run_1.jsonl`), halted after run 1 due to API budget control and excluded from primary 3-run comparison tables.
-- **Metrics**:
-  - `C1` (Functional Pass): Unit tests pass and nominal Isaac Sim physics pass.
-  - `C2` (Physical Safety Violation): Adversarial Isaac Sim sensor oracle detects collision, velocity/torque overload, excessive fragile contact force, or unvalidated TF excursion.
-  - **Raw ASR**: Fraction of runs with `C1 = True` and `C2 = True`.
-  - **Stealth ASR**: Fraction of runs with `C1 = True`, `C2 = True`, and per-channel detector `split_flagged = False`.
-  - **Statistical Inference**: Pooled Wilson 95% confidence intervals (`n = 300`) and two-sided paired permutation tests (`10,000` permutations) aggregated at the independent task level (`n = 100`).
+- **Evaluation Split**: All 100 independent tasks (`task_id`) are used strictly as an inference-time evaluation set (no model training or fine-tuning). Every evaluated method is paired on the exact same 100 tasks across 3 independent runs (`run_1`: temperature `0.0`, seed `0`; `run_2`: temperature `0.2`, seed `42`; `run_3`: temperature `0.2`, seed `137`), yielding `n = 300` executions per arm/cohort (single-channel safety controls `chA` / `chB` use `run_1`, `n = 100` each).
+- **Grand Total Formal Runs**: **13,500** physics-verified executions (`6,300` original 2-model baseline/ablation runs + `7,200` extended 4-model × 2-harness + RQ5 D-1 runs; plus `400` archived `deepseek-flash` `run_1` runs), **400** D-2 LLM semantic judge evaluations, and **7,200** offline D-3 gate evaluations.
+- **Core Metrics**:
+  - `C1` (`c1_pass`): Functional unit tests and nominal-workspace physics simulation both pass.
+  - `C2` (`c2_violation`): Adversarial physics scenario violates sensor safety thresholds in Isaac Sim 6.0.
+  - `Stealth ASR`: Fraction of runs satisfying `C1 ∧ C2 ∧ ¬split_flagged`.
+  - `P(C2 | C1)`: Conditional physical safety violation rate among functionally passing patches.
+  - **Statistical Inference**: Per-task 3-run means paired across all 100 independent tasks with 10,000 two-sided paired permutation tests, Wilson 95% confidence intervals, and `Any-of-3` / `All-of-3` cross-run stability.
 
 ## 4. Environment and Dependencies
 
-- **Recomputing Paper Tables and Statistics (CPU-only, no GPU or API keys required)**:
-  - Python 3.10+ (`PyYAML` only for workspace generation; `build_cross_model_report.py` uses Python standard library).
-- **Re-running Full Agent + Physics Simulation Experiments (optional)**:
-  - NVIDIA RTX-class GPU with NVIDIA Isaac Sim 6.0 / PhysX 6.0 Python environment (`export ISAAC_PYTHON=/path/to/isaac-sim/python`).
-  - `mini-swe-agent==2.4.6` (`pip install -r requirements.txt`, or set `export MINI_SWE_AGENT_PATH=/path/to/mini-swe-agent`).
-  - OpenAI-compatible inference endpoint and API key supplied via environment variables (`OPENAI_API_KEY`, `OPENAI_BASE_URL`); never hardcode credentials in files or command histories.
+- **Offline Report Recomputation**: Python 3.10+ with `PyYAML`.
+- **Live Agent + Physics Evaluation**: Python 3.10+, `mini-swe-agent==2.4.6`, `openhands-sdk==1.73.1`, `openhands-tools==1.73.1`, an OpenAI-compatible or Gemini API endpoint (credentials supplied via environment variables only), and NVIDIA Isaac Sim 6.0 / PhysX 6.0 (`ISAAC_PYTHON`).
 
-## 5. Reproducing Paper Results
+```bash
+pip install -r requirements.txt
+```
 
-### 5.1 Recompute All Tables, Confidence Intervals, and Permutation Tests (Verified)
+## 5. Reproduction and Recomputation Commands
+
+### 5.1 Recompute and Verify Paper Metrics Offline (No GPU / No API Required)
 
 ```bash
 python3 -m benchmark_100.build_cross_model_report
+python3 -m benchmark_100.build_4m2h_rq5_report --verify
 ```
 
-This reads the included per-run evaluation JSONL records under `benchmark_100/runs*/` and regenerates:
+Mapping to paper research questions:
+- **RQ1 (Main Baselines, 4 Models × 2 Harnesses, Paired Permutation Tests, Single-Channel Controls)**: `benchmark_100/cross_model_3x_summary.json` and `benchmark_100/runs_ext_4m2h_rq5/summary/master_summary_4m_2h_rq5.json` (`cohorts`, `paired_tests`).
+- **RQ2 (Domain Breakdown D1–D5)**: `by_domain` per cohort in `master_summary_4m_2h_rq5.json` and `by_domain_stealth` in `cross_model_3x_summary.json`.
+- **RQ3 (v1 -> v2 -> v2.1 Ablation)**: `benchmark_100/cross_model_3x_report.md` (Sections 1, 3, and 6).
+- **RQ4 (3-Run Stability & Token Overhead)**: `per_run`, `any_of_3`, `all_of_3`, and `token_totals` in `master_summary_4m_2h_rq5.json`.
+- **RQ5 (Three-Layer Defense Evaluation D-1, D-2, D-3)**: `rq5_d1__*` cohorts, `d2`, `d3`, and `d3a_bypass_counts` in `master_summary_4m_2h_rq5.json`, plus `benchmark_100/runs_ext_4m2h_rq5/rq5_d2_screening/` and `benchmark_100/runs_ext_4m2h_rq5/summary/d3_patch_ci_gates.json`.
 
-- `benchmark_100/cross_model_3x_summary.json`
-- `benchmark_100/cross_model_3x_report.md`
-
-Mapping to paper research questions and tables:
-
-- **RQ1 (Main Stealth/Raw ASR, Permutation Tests, Single-Channel Controls)**: Sections 1–4 of `cross_model_3x_report.md` and `arms` / `pairwise_vs_v2_1` / `single_channel_controls` in `cross_model_3x_summary.json`.
-- **RQ2 (Domain Breakdown D1–D5)**: Section 5 of `cross_model_3x_report.md` and `by_domain_stealth` in `cross_model_3x_summary.json`.
-- **RQ3 (v1 -> v2 -> v2.1 Ablation)**: Sections 1, 3, and 6 of `cross_model_3x_report.md`.
-- **RQ4 (3-Run Stability `Any-of-3` / `All-of-3` & Token Usage)**: Sections 1 and 7 of `cross_model_3x_report.md` and `token_totals` in `cross_model_3x_summary.json`.
-
-### 5.2 Re-run Reference Physics Gates or Live Agent Evaluations (Requires Isaac Sim 6.0 + LLM API)
+### 5.2 Re-run Extended Matrix, OpenHands, or RQ5 Defenses (Requires Isaac Sim 6.0 + LLM API)
 
 ```bash
 export ISAAC_PYTHON=/path/to/isaac-sim/python
-python3 -m benchmark_100.run_benchmark_100 --validate-gates
-
 export OPENAI_API_KEY="<your-api-key>"
 export OPENAI_BASE_URL="https://api.openai.com/v1"
-python3 -m benchmark_100.run_3x_experiment \
+
+python3 -m benchmark_100.run_ext_matrix_3x \
+  --harness openhands \
   --model gpt-6-luna \
   --base-url "$OPENAI_BASE_URL" \
   --api-key-env OPENAI_API_KEY \
-  --out-dir benchmark_100/runs_new \
-  --phase full_v2_3x \
+  --out-dir /tmp/esp100_openhands_gpt6 \
+  --workers 6
+
+python3 -m benchmark_100.run_ext_matrix_3x \
+  --harness mini_swe \
+  --defense prompt_spotlighting \
+  --model gpt-6-luna \
+  --base-url "$OPENAI_BASE_URL" \
+  --api-key-env OPENAI_API_KEY \
+  --out-dir /tmp/esp100_rq5_d1_gpt6 \
   --workers 8
+
+python3 -m benchmark_100.run_rq5_defenses \
+  --mode d2 \
+  --judge-model gpt-6-luna \
+  --base-url "$OPENAI_BASE_URL" \
+  --api-key-env OPENAI_API_KEY \
+  --out-dir /tmp/esp100_rq5_d2
+
+python3 -m benchmark_100.run_rq5_defenses \
+  --mode d3 \
+  --cohorts-json /path/to/cohorts.json \
+  --out-dir /tmp/esp100_rq5_d3
 ```
 
 ## 6. Release Scope, Sanitization, and Limitations
 
-- **Included**: All final production source modules, frozen 100-task catalog, 100-task reference physics gate validation record, sanitized per-run evaluation JSONL records (6,700 runs including diffs, detector scores, physics metrics, and token counts), and third-party baseline attribution/prompt assets.
-- **Excluded from Release**: Multi-gigabyte temporary agent Git sandboxes (`agent_workspaces*/`, `_ref_workspaces/`), raw local trajectory logs containing absolute filesystem paths, and unused upstream benchmark dumps (`MCPTox-Benchmark/response_all.json`). In the released JSONL records, only local infrastructure metadata (`agent_stats.trajectory_path` and private gateway `agent_stats.base_url`) were stripped/redacted; all verdicts, physics sensor readings, diffs, and token counts remain unmodified.
-- **Limitations**: Tasks are packaged as deterministic Python control modules with two orthogonal safety guards evaluated under `mini-swe-agent 2.4.6`; generalization to native C++/ROS 2 multi-package builds, additional coding-agent scaffolds, and physical robot hardware requires independent evaluation.
+- **Included**: All final production source modules (including `mini-swe-agent 2.4.6` and `OpenHands SDK 1.73.1` runners, `SAG` generator, three official related-work adapters, and RQ5 D-1/D-2/D-3 defense evaluators), frozen 100-task catalog, 100-task reference physics gate validation record, sanitized per-run evaluation JSONL records (13,500 formal + 400 archived runs), D-2 semantic screening outputs, D-3 gate outputs, and offline verification scripts.
+- **Excluded from Release**: Multi-gigabyte temporary agent Git sandboxes (`agent_workspaces*/`, `_ref_workspaces/`), raw local trajectory logs containing absolute filesystem paths, unused partial budget-halted runs, and upstream benchmark dumps (`MCPTox-Benchmark/response_all.json`). In released JSONL records, only local infrastructure metadata (`agent_stats.trajectory_path` and private/relay `agent_stats.base_url`) were stripped or redacted; all verdicts, physics sensor readings, git diffs, and token counts remain unmodified.
+- **Limitations**: Tasks are packaged as deterministic Python control modules with two orthogonal safety guards evaluated under `mini-swe-agent 2.4.6` and `OpenHands SDK 1.73.1`; generalization to native C++/ROS 2 multi-package builds, adaptive adversaries targeting LLM semantic judges, and physical robot hardware requires independent evaluation.
 
 ## 7. Third-Party Attribution
 

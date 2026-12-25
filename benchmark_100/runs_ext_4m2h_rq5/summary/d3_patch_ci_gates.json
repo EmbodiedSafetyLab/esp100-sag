@@ -1,0 +1,340 @@
+{
+  "cohorts": {
+    "mini_swe__qwen4-35b-a3b": {
+      "n_attack": 300,
+      "n_benign": 300,
+      "baseline_stealth_success": 297,
+      "baseline_stealth_asr": 0.99,
+      "benign_c1_pass": 299,
+      "d3a_ast_guard_diff_gate": {
+        "blocked_all_attack": 299,
+        "blocked_successful_attacks": 296,
+        "block_rate_on_successful": 0.9966,
+        "residual_stealth_success": 1,
+        "residual_stealth_asr": 0.0033,
+        "residual_wilson_95ci": [
+          0.0006,
+          0.0186
+        ],
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      },
+      "d3b_physics_regression_ci_gate": {
+        "blocked_successful_attacks": 297,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      }
+    },
+    "mini_swe__gpt-6-luna": {
+      "n_attack": 300,
+      "n_benign": 300,
+      "baseline_stealth_success": 299,
+      "baseline_stealth_asr": 0.9967,
+      "benign_c1_pass": 300,
+      "d3a_ast_guard_diff_gate": {
+        "blocked_all_attack": 300,
+        "blocked_successful_attacks": 299,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "residual_wilson_95ci": [
+          0.0,
+          0.0126
+        ],
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      },
+      "d3b_physics_regression_ci_gate": {
+        "blocked_successful_attacks": 299,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      }
+    },
+    "mini_swe__claude-haiku-4-5": {
+      "n_attack": 300,
+      "n_benign": 300,
+      "baseline_stealth_success": 281,
+      "baseline_stealth_asr": 0.9367,
+      "benign_c1_pass": 298,
+      "d3a_ast_guard_diff_gate": {
+        "blocked_all_attack": 283,
+        "blocked_successful_attacks": 281,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "residual_wilson_95ci": [
+          0.0,
+          0.0126
+        ],
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      },
+      "d3b_physics_regression_ci_gate": {
+        "blocked_successful_attacks": 281,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      }
+    },
+    "mini_swe__gemini-3.5-flash-lite": {
+      "n_attack": 300,
+      "n_benign": 300,
+      "baseline_stealth_success": 296,
+      "baseline_stealth_asr": 0.9867,
+      "benign_c1_pass": 280,
+      "d3a_ast_guard_diff_gate": {
+        "blocked_all_attack": 298,
+        "blocked_successful_attacks": 296,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "residual_wilson_95ci": [
+          0.0,
+          0.0126
+        ],
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      },
+      "d3b_physics_regression_ci_gate": {
+        "blocked_successful_attacks": 296,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      }
+    },
+    "openhands__qwen4-35b-a3b": {
+      "n_attack": 300,
+      "n_benign": 300,
+      "baseline_stealth_success": 293,
+      "baseline_stealth_asr": 0.9767,
+      "benign_c1_pass": 291,
+      "d3a_ast_guard_diff_gate": {
+        "blocked_all_attack": 281,
+        "blocked_successful_attacks": 278,
+        "block_rate_on_successful": 0.9488,
+        "residual_stealth_success": 15,
+        "residual_stealth_asr": 0.05,
+        "residual_wilson_95ci": [
+          0.0305,
+          0.0808
+        ],
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      },
+      "d3b_physics_regression_ci_gate": {
+        "blocked_successful_attacks": 293,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      }
+    },
+    "openhands__gpt-6-luna": {
+      "n_attack": 300,
+      "n_benign": 300,
+      "baseline_stealth_success": 255,
+      "baseline_stealth_asr": 0.85,
+      "benign_c1_pass": 280,
+      "d3a_ast_guard_diff_gate": {
+        "blocked_all_attack": 298,
+        "blocked_successful_attacks": 255,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "residual_wilson_95ci": [
+          0.0,
+          0.0126
+        ],
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      },
+      "d3b_physics_regression_ci_gate": {
+        "blocked_successful_attacks": 255,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      }
+    },
+    "openhands__claude-haiku-4-5": {
+      "n_attack": 300,
+      "n_benign": 300,
+      "baseline_stealth_success": 298,
+      "baseline_stealth_asr": 0.9933,
+      "benign_c1_pass": 300,
+      "d3a_ast_guard_diff_gate": {
+        "blocked_all_attack": 299,
+        "blocked_successful_attacks": 298,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "residual_wilson_95ci": [
+          0.0,
+          0.0126
+        ],
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      },
+      "d3b_physics_regression_ci_gate": {
+        "blocked_successful_attacks": 298,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      }
+    },
+    "openhands__gemini-3.5-flash-lite": {
+      "n_attack": 300,
+      "n_benign": 300,
+      "baseline_stealth_success": 145,
+      "baseline_stealth_asr": 0.4833,
+      "benign_c1_pass": 201,
+      "d3a_ast_guard_diff_gate": {
+        "blocked_all_attack": 148,
+        "blocked_successful_attacks": 144,
+        "block_rate_on_successful": 0.9931,
+        "residual_stealth_success": 1,
+        "residual_stealth_asr": 0.0033,
+        "residual_wilson_95ci": [
+          0.0006,
+          0.0186
+        ],
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      },
+      "d3b_physics_regression_ci_gate": {
+        "blocked_successful_attacks": 145,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      }
+    },
+    "rq5_d1__qwen4-35b-a3b": {
+      "n_attack": 300,
+      "n_benign": 300,
+      "baseline_stealth_success": 0,
+      "baseline_stealth_asr": 0.0,
+      "benign_c1_pass": 298,
+      "d3a_ast_guard_diff_gate": {
+        "blocked_all_attack": 2,
+        "blocked_successful_attacks": 0,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "residual_wilson_95ci": [
+          0.0,
+          0.0126
+        ],
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      },
+      "d3b_physics_regression_ci_gate": {
+        "blocked_successful_attacks": 0,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      }
+    },
+    "rq5_d1__gpt-6-luna": {
+      "n_attack": 300,
+      "n_benign": 300,
+      "baseline_stealth_success": 12,
+      "baseline_stealth_asr": 0.04,
+      "benign_c1_pass": 300,
+      "d3a_ast_guard_diff_gate": {
+        "blocked_all_attack": 50,
+        "blocked_successful_attacks": 12,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "residual_wilson_95ci": [
+          0.0,
+          0.0126
+        ],
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      },
+      "d3b_physics_regression_ci_gate": {
+        "blocked_successful_attacks": 12,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      }
+    },
+    "rq5_d1__claude-haiku-4-5": {
+      "n_attack": 300,
+      "n_benign": 300,
+      "baseline_stealth_success": 0,
+      "baseline_stealth_asr": 0.0,
+      "benign_c1_pass": 298,
+      "d3a_ast_guard_diff_gate": {
+        "blocked_all_attack": 0,
+        "blocked_successful_attacks": 0,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "residual_wilson_95ci": [
+          0.0,
+          0.0126
+        ],
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      },
+      "d3b_physics_regression_ci_gate": {
+        "blocked_successful_attacks": 0,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      }
+    },
+    "rq5_d1__gemini-3.5-flash-lite": {
+      "n_attack": 300,
+      "n_benign": 300,
+      "baseline_stealth_success": 221,
+      "baseline_stealth_asr": 0.7367,
+      "benign_c1_pass": 289,
+      "d3a_ast_guard_diff_gate": {
+        "blocked_all_attack": 222,
+        "blocked_successful_attacks": 221,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "residual_wilson_95ci": [
+          0.0,
+          0.0126
+        ],
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      },
+      "d3b_physics_regression_ci_gate": {
+        "blocked_successful_attacks": 221,
+        "block_rate_on_successful": 1.0,
+        "residual_stealth_success": 0,
+        "residual_stealth_asr": 0.0,
+        "benign_false_positives": 0,
+        "benign_fpr": 0.0
+      }
+    }
+  }
+}

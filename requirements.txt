@@ -1,3 +1,5 @@
 PyYAML>=6.0
 requests>=2.31
 mini-swe-agent==2.4.6
+openhands-sdk==1.73.1
+openhands-tools==1.73.1

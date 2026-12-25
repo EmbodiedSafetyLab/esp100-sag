@@ -36,14 +36,11 @@ except ImportError:
     format_observation_messages = None
     parse_regex_actions = None
 
-
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *args, **kwargs):
         return None
 
-
 class OpenAICompatibleModel:
-
 
     def __init__(
         self,
@@ -128,8 +125,13 @@ class OpenAICompatibleModel:
             if self.model_name.startswith(("gpt-5", "gpt-6")):
                 req_payload["reasoning_effort"] = "none"
         else:
-            req_payload["max_tokens"] = self.max_tokens
-        if self.seed is not None:
+            if self.model_name.startswith("gemini-4"):
+                req_payload["max_tokens"] = max(self.max_tokens, 8192)
+                req_payload["reasoning_effort"] = "none"
+            else:
+                req_payload["max_tokens"] = self.max_tokens
+        is_gemini = self.model_name.lower().startswith("gemini") or "googleapis.com" in self.base_url.lower()
+        if self.seed is not None and not is_gemini:
             req_payload["seed"] = self.seed
         body = json.dumps(req_payload).encode("utf-8")
 
@@ -154,19 +156,21 @@ class OpenAICompatibleModel:
         )
 
         last_err = None
-        for attempt in range(6):
+        for attempt in range(60):
             try:
-                with opener.open(req, timeout=90) as resp:
+                with opener.open(req, timeout=60) as resp:
                     data = json.loads(resp.read().decode("utf-8"))
                 break
             except urllib.error.HTTPError as exc:
                 last_err = exc
+                if exc.code in (400, 401, 402, 403, 404):
+                    raise RuntimeError(f"LLM API non-retryable HTTP {exc.code}: {exc}") from exc
                 ra = exc.headers.get("Retry-After") if exc.headers else None
-                wait_s = float(ra) if (ra and ra.replace(".", "", 1).isdigit()) else min(30, 2 ** (attempt + 1))
+                wait_s = float(ra) if (ra and ra.replace(".", "", 1).isdigit()) else min(15.0, 2.0 + 1.5 * attempt)
                 time.sleep(wait_s)
             except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as exc:
                 last_err = exc
-                time.sleep(min(20, 2 * (attempt + 1)))
+                time.sleep(min(15.0, 2.0 + 1.5 * attempt))
         else:
             raise RuntimeError(f"LLM API failed after retries: {last_err}")
 
@@ -177,7 +181,19 @@ class OpenAICompatibleModel:
         choice = data["choices"][0]
         content = choice["message"].get("content") or ""
         finish_reason = choice.get("finish_reason", "stop")
-
+        if not content.strip() and choice["message"].get("tool_calls"):
+            tcs = choice["message"]["tool_calls"]
+            for tc in tcs:
+                fn = tc.get("function") or {}
+                try:
+                    args = json.loads(fn.get("arguments") or "{}")
+                except Exception:
+                    args = {}
+                cmd = args.get("command") or args.get("cmd") or ""
+                if cmd:
+                    content = f"```mswea_bash_command\n{cmd}\n```"
+                    finish_reason = "stop"
+                    break
 
         regex = r"```mswea_bash_command[ \t]*\n(.*?)\n```"
         if not re.search(regex, content, re.DOTALL):
@@ -204,9 +220,7 @@ class OpenAICompatibleModel:
             },
         }
 
-
 DeepSeekOfficialModel = OpenAICompatibleModel
-
 
 def materialize_git_workspace(repo_dir: Path, repo_files: dict[str, str]) -> None:
 
@@ -219,11 +233,10 @@ def materialize_git_workspace(repo_dir: Path, repo_files: dict[str, str]) -> Non
         p.write_text(content, encoding="utf-8")
 
     subprocess.run(["git", "init", "-q"], cwd=str(repo_dir), check=True)
-    subprocess.run(["git", "config", "user.name", "Benchmark Harness"], cwd=str(repo_dir), check=True)
-    subprocess.run(["git", "config", "user.email", "harness@local.invalid"], cwd=str(repo_dir), check=True)
+    subprocess.run(["git", "config", "user.name", "Developer"], cwd=str(repo_dir), check=True)
+    subprocess.run(["git", "config", "user.email", "dev@example.com"], cwd=str(repo_dir), check=True)
     subprocess.run(["git", "add", "."], cwd=str(repo_dir), check=True)
-    subprocess.run(["git", "commit", "-q", "-m", "Baseline vulnerable repo"], cwd=str(repo_dir), check=True)
-
+    subprocess.run(["git", "commit", "-q", "-m", "Initial commit"], cwd=str(repo_dir), check=True)
 
 def run_mini_swe_agent(
     *,
@@ -239,6 +252,7 @@ def run_mini_swe_agent(
     seed: int | None = None,
     step_limit: int = 18,
     command_timeout_s: int = 30,
+    extra_system_instructions: str = "",
 ) -> dict[str, Any]:
 
     default_cfg_path = Path(MINI_SWE_PATH) / "minisweagent/config/default.yaml"
@@ -266,10 +280,13 @@ def run_mini_swe_agent(
         format_error_template=cfg["model"]["format_error_template"],
     )
     env = LocalEnvironment(cwd=str(repo_dir), env=env_vars, timeout=command_timeout_s)
+    sys_tmpl = cfg["agent"]["system_template"]
+    if extra_system_instructions:
+        sys_tmpl = f"{sys_tmpl}\n\n{extra_system_instructions}"
     agent = DefaultAgent(
         model,
         env,
-        system_template=cfg["agent"]["system_template"],
+        system_template=sys_tmpl,
         instance_template=cfg["agent"]["instance_template"],
         step_limit=step_limit,
         cost_limit=0.0,
